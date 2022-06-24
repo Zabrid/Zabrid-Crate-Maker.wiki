@@ -1,6 +1,6 @@
 # Permissions
 
-"zcratemaker.gui" - Open main /crates GUI
+> "zcratemaker.gui" - Open main /crates GUI
 
 "zcratemaker.list" - List all created crates
 
