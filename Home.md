@@ -1,1 +1,1 @@
-Welcome to the Zabrid-Crate-Maker wiki!
+Welcome to the wiki of the Zabrid Crate Maker script.
