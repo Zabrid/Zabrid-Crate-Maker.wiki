@@ -2,6 +2,8 @@
 
 > "zcratemaker.gui" - Open main /crates GUI
 
+> "zcratemaker.help" - Use the /crates help command
+
 > "zcratemaker.list" - List all created crates
 
 > "zcratemaker.crate" - Create new crates
