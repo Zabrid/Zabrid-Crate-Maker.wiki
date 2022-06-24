@@ -1,3 +1,1 @@
-[Permissions](https://github.com/Zabrid/Zabrid-Crate-Maker/wiki/Permissions)
-
-[Commands](https://github.com/Zabrid/Zabrid-Crate-Maker/wiki/Commands)
+For support join the Development Discord https://discord.gg/HRuRU3kB5k
