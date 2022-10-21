@@ -8,7 +8,6 @@ Rerolling allows servers to give their users the ability to reroll a reward they
 You can configure the reroll GUI in the config.sk with the following options:
 
 `
-  # Reroll Configurations
     # Permission for rerolling: zcratemaker.reroll
     # Configure the GUI
     reroll gui [name]: "&6Collect Prize"
