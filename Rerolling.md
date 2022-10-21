@@ -1,5 +1,7 @@
 Rerolling allows servers to give their users the ability to reroll a reward they don't like. This is recommended to be some kind of donator perk.
 
+Permission: zcratemaker.reroll
+
 **REROLLING DOES NOT OCCUR WHEN OPENING MULTIPLE CRATES AT ONCE!** (In the case of opening all in the main /crates GUI)
 
 ![image](https://user-images.githubusercontent.com/98011858/197123822-068a7034-0f8c-4117-8fab-7e49b1e9500d.png)
