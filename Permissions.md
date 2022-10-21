@@ -20,4 +20,4 @@
 
 > "zcratemaker.additem" - Add an item/command to a crate.
 
-> "zcratemaker.reroll" - Gives players ability to reroll once.
+> "zcratemaker.reroll" - Gives players ability to reroll rewards once.
