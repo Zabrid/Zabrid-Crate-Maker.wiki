@@ -13,7 +13,6 @@ You can configure the reroll GUI in the config.sk with the following options:
     reroll gui [name]: "&6Collect Prize"
     reroll gui [size]: 1
     reroll gui [fill-item]: 1 of black stained glass pane named "&6Crates"
-
     # Items inside of the GUI
     reroll gui [reroll-collect] [slot]: 2
     reroll gui [reroll-collect] [item]: 1 of lime stained glass pane named "&aCollect" with lore "&7Click to collect your crate prize."
