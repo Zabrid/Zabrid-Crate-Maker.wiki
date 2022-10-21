@@ -19,3 +19,5 @@
 > "zcratemaker.giveall" - Give all online players a crate key
 
 > "zcratemaker.additem" - Add an item/command to a crate.
+
+> "zcratemaker.reroll" - Gives players ability to reroll once.
