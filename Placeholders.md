@@ -1,0 +1,1 @@
+Use the placeholder `%zcratemakerkeys_<crate>%` to retrieve the amount of a certain crate a player has (virtual crates only).
